@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-10-30",
-      "target_quarter": "2026-Q4",
-      "dfm": 6.7,
-      "bvar": 5.6,
-      "beq": 4.7,
-      "ensemble": 5.6,
-      "actual": null
-    },
     {
       "date": "2026-10-31",
       "target_quarter": "2026-Q4",
@@ -493,6 +484,15 @@
     },
     {
       "date": "2026-11-28",
+      "target_quarter": "2026-Q4",
+      "dfm": 9.6,
+      "bvar": 5.3,
+      "beq": 4.8,
+      "ensemble": 5.3,
+      "actual": null
+    },
+    {
+      "date": "2026-11-29",
       "target_quarter": "2026-Q4",
       "dfm": 9.6,
       "bvar": 5.3,
