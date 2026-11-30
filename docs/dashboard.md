@@ -2,7 +2,7 @@
 
 > *Comparable to [OpenDOSM GDP Dashboard](https://open.dosm.gov.my/dashboard/gdp)*
 
-**Last updated:** 2026-11-29 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
+**Last updated:** 2026-11-30 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
 
 ---
 
@@ -18,7 +18,7 @@
 
 | Model | Nowcast | vs AR(1) | Description |
 |-------|:-------:|:--------:|-------------|
-| **DFM** | `+9.6%` | 4.1pp | Dynamic Factor Model |
+| **DFM** | `+10.1%` | 4.6pp | Dynamic Factor Model |
 | **BVAR** | `+5.3%` | -0.2pp | Bayesian VAR |
 | **AR(1)** | `+5.5%` | — | Persistence (baseline) |
 | **Ensemble** | `+5.3%` | -0.2pp | Median of DFM + BVAR |
@@ -99,7 +99,6 @@
 
 | Date | Target | DFM | BVAR | AR(1) | Ensemble | Actual |
 |------|:------:|:---:|:----:|:-----:|:--------:|:------:|
-| 2026-10-31 | 2026-Q4 | +6.7% | +5.6% | — | +5.6% | — |
 | 2026-11-01 | 2026-Q4 | +7.0% | +5.6% | — | +5.6% | — |
 | 2026-11-02 | 2026-Q4 | +7.8% | +5.6% | — | +5.6% | — |
 | 2026-11-03 | 2026-Q4 | +8.8% | +5.6% | — | +5.6% | — |
@@ -129,6 +128,7 @@
 | 2026-11-27 | 2026-Q4 | +10.0% | +5.3% | — | +5.3% | — |
 | 2026-11-28 | 2026-Q4 | +9.6% | +5.3% | — | +5.3% | — |
 | 2026-11-29 | 2026-Q4 | +9.6% | +5.3% | — | +5.3% | — |
+| 2026-11-30 | 2026-Q4 | +10.1% | +5.3% | — | +5.3% | — |
 
 ---
 
