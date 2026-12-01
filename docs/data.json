@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-01",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -7,7 +7,7 @@
   },
   "nowcast": {
     "quarter": "Q4 2026",
-    "dfm": 10.08,
+    "dfm": 7.9,
     "bvar": 5.28,
     "ar1": 5.5,
     "ensemble": 5.28,
@@ -76,7 +76,7 @@
       "rmse": 2.589,
       "fda": 100.0,
       "n": 127,
-      "latest": 10.1
+      "latest": 7.9
     },
     {
       "model": "BVAR",
@@ -92,7 +92,7 @@
       "rmse": 1.574,
       "fda": 100.0,
       "n": 108,
-      "latest": 4.8
+      "latest": 4.9
     },
     {
       "model": "AR1",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-01",
-      "target_quarter": "2026-Q4",
-      "dfm": 7.0,
-      "bvar": 5.6,
-      "beq": 4.7,
-      "ensemble": 5.6,
-      "actual": null
-    },
     {
       "date": "2026-11-02",
       "target_quarter": "2026-Q4",
@@ -497,6 +488,15 @@
       "dfm": 10.1,
       "bvar": 5.3,
       "beq": 4.8,
+      "ensemble": 5.3,
+      "actual": null
+    },
+    {
+      "date": "2026-12-01",
+      "target_quarter": "2026-Q4",
+      "dfm": 7.9,
+      "bvar": 5.3,
+      "beq": 4.9,
       "ensemble": 5.3,
       "actual": null
     }
