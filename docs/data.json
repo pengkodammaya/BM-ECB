@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-06",
-      "target_quarter": "2026-Q4",
-      "dfm": 8.8,
-      "bvar": 5.6,
-      "beq": 4.7,
-      "ensemble": 5.6,
-      "actual": null
-    },
     {
       "date": "2026-11-07",
       "target_quarter": "2026-Q4",
@@ -499,6 +490,15 @@
       "beq": 4.9,
       "ensemble": 5.3,
       "actual": null
+    },
+    {
+      "date": "2026-12-06",
+      "target_quarter": "2026-Q4",
+      "dfm": 7.6,
+      "bvar": 5.3,
+      "beq": 4.9,
+      "ensemble": 5.3,
+      "actual": null
     }
   ],
   "arc_next": [
@@ -603,8 +603,18 @@
       "ref": ""
     },
     {
+      "date": "2027-01-21",
+      "release": "Advance Gross Domestic Product (GDP) Estimates Fourth Quarter 2026",
+      "ref": ""
+    },
+    {
       "date": "2027-02-12",
       "release": "Gross Domestic Product Fourth Quarter 2026",
+      "ref": ""
+    },
+    {
+      "date": "2027-04-21",
+      "release": "Advance Gross Domestic Product (GDP) Estimates First Quarter 2027",
       "ref": ""
     },
     {
@@ -613,8 +623,18 @@
       "ref": ""
     },
     {
+      "date": "2027-07-21",
+      "release": "Advance Gross Domestic Product (GDP) Estimates Second Quarter 2027",
+      "ref": ""
+    },
+    {
       "date": "2027-08-13",
       "release": "Gross Domestic Product Second Quarter 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-10-21",
+      "release": "Advance Gross Domestic Product (GDP) Estimates Third Quarter 2027",
       "ref": ""
     },
     {
