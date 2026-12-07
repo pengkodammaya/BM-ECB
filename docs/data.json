@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -7,7 +7,7 @@
   },
   "nowcast": {
     "quarter": "Q4 2026",
-    "dfm": 7.61,
+    "dfm": 7.54,
     "bvar": 5.26,
     "ar1": 5.5,
     "ensemble": 5.26,
@@ -76,7 +76,7 @@
       "rmse": 2.589,
       "fda": 100.0,
       "n": 127,
-      "latest": 7.6
+      "latest": 7.5
     },
     {
       "model": "BVAR",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-07",
-      "target_quarter": "2026-Q4",
-      "dfm": 9.7,
-      "bvar": 5.6,
-      "beq": 4.7,
-      "ensemble": 5.6,
-      "actual": null
-    },
     {
       "date": "2026-11-08",
       "target_quarter": "2026-Q4",
@@ -499,6 +490,15 @@
       "beq": 4.9,
       "ensemble": 5.3,
       "actual": null
+    },
+    {
+      "date": "2026-12-07",
+      "target_quarter": "2026-Q4",
+      "dfm": 7.5,
+      "bvar": 5.3,
+      "beq": 4.9,
+      "ensemble": 5.3,
+      "actual": null
     }
   ],
   "arc_next": [
@@ -608,8 +608,23 @@
       "ref": ""
     },
     {
+      "date": "2027-01-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, November 2026",
+      "ref": ""
+    },
+    {
       "date": "2027-02-12",
       "release": "Gross Domestic Product Fourth Quarter 2026",
+      "ref": ""
+    },
+    {
+      "date": "2027-02-23",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, December 2026",
+      "ref": ""
+    },
+    {
+      "date": "2027-03-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, January 2027",
       "ref": ""
     },
     {
@@ -618,8 +633,23 @@
       "ref": ""
     },
     {
+      "date": "2027-04-23",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, February 2027",
+      "ref": ""
+    },
+    {
       "date": "2027-05-14",
       "release": "Gross Domestic Product First Quarter 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-05-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, March 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-06-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, April 2027",
       "ref": ""
     },
     {
@@ -628,8 +658,23 @@
       "ref": ""
     },
     {
+      "date": "2027-07-23",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, May 2027",
+      "ref": ""
+    },
+    {
       "date": "2027-08-13",
       "release": "Gross Domestic Product Second Quarter 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-08-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, June 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-09-24",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, July 2027",
       "ref": ""
     },
     {
@@ -638,8 +683,23 @@
       "ref": ""
     },
     {
+      "date": "2027-10-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, August 2027",
+      "ref": ""
+    },
+    {
       "date": "2027-11-12",
       "release": "Gross Domestic Product Third Quarter 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-11-25",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, September 2027",
+      "ref": ""
+    },
+    {
+      "date": "2027-12-24",
+      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, October 2027",
       "ref": ""
     }
   ],
