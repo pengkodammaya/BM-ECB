@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11",
+  "lastUpdated": "2026-12-12",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -7,7 +7,7 @@
   },
   "nowcast": {
     "quarter": "Q4 2026",
-    "dfm": 7.99,
+    "dfm": 7.5,
     "bvar": 5.26,
     "ar1": 5.5,
     "ensemble": 5.26,
@@ -76,7 +76,7 @@
       "rmse": 2.589,
       "fda": 100.0,
       "n": 127,
-      "latest": 8.0
+      "latest": 7.5
     },
     {
       "model": "BVAR",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-12",
-      "target_quarter": "2026-Q4",
-      "dfm": 12.5,
-      "bvar": 5.6,
-      "beq": 4.7,
-      "ensemble": 5.6,
-      "actual": null
-    },
     {
       "date": "2026-11-13",
       "target_quarter": "2026-Q4",
@@ -499,6 +490,15 @@
       "beq": 4.9,
       "ensemble": 5.3,
       "actual": null
+    },
+    {
+      "date": "2026-12-12",
+      "target_quarter": "2026-Q4",
+      "dfm": 7.5,
+      "bvar": 5.3,
+      "beq": 4.9,
+      "ensemble": 5.3,
+      "actual": null
     }
   ],
   "arc_next": [
@@ -732,21 +732,21 @@
           "Q1 2027": 8.9
         }
       },
-      "imports": {
-        "levels": {
-          "Q2 2026": 151000.0,
-          "Q3 2026": 152000.0,
-          "Q4 2026": 178000.0,
-          "Q1 2027": 167000.0
-        },
-        "unit": "MYR Million"
-      },
       "exports": {
         "levels": {
           "Q2 2026": 179000.0,
           "Q3 2026": 180000.0,
           "Q4 2026": 210000.0,
           "Q1 2027": 184000.0
+        },
+        "unit": "MYR Million"
+      },
+      "imports": {
+        "levels": {
+          "Q2 2026": 151000.0,
+          "Q3 2026": 152000.0,
+          "Q4 2026": 178000.0,
+          "Q1 2027": 167000.0
         },
         "unit": "MYR Million"
       },
