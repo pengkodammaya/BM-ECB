@@ -1,6 +1,6 @@
 # Malaysia GDP Nowcasting — Live Leaderboard
 
-**Updated:** 2026-12-17 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
+**Updated:** 2026-12-18 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
 
 ## GDP Nowcast (YoY %)
 
@@ -8,9 +8,9 @@
 
 | Model | Nowcast |
 |-------|--------|
-| DFM | `+6.5%` |
-| BVAR | `+5.2%` |
-| ENSEMBLE | `+5.2%` |
+| DFM | `+5.8%` |
+| BVAR | `+5.3%` |
+| ENSEMBLE | `+5.3%` |
 
 ## GDP by Expenditure Category (YoY %)
 
@@ -18,11 +18,11 @@
 
 | Component | BVAR | DFM | Actual (target Q) | Error |
 |-----------|------|-----|-------------------|-------|
-| **Private Consumption** (C) | +4.8% | +10.0% | pending | pending |
+| **Private Consumption** (C) | +4.9% | +8.4% | pending | pending |
 | **Gross Fixed Capital Formation** (I) | +5.1% | -2.5% | pending | pending |
 | **Government Consumption** (G) | +6.5% | +5.3% | pending | pending |
-| **Exports** (X) | +13.5% | +7.0% | pending | pending |
-| **Imports** (M) | +11.0% | +6.8% | pending | pending |
+| **Exports** (X) | +13.2% | +6.1% | pending | pending |
+| **Imports** (M) | +11.0% | +6.7% | pending | pending |
 
 ## GDP by Economic Sector (YoY %)
 
@@ -77,7 +77,6 @@
 
 | Date | Target Q | DFM | BVAR | BEQ | ENSEMBLE |
 |------|----------|-----|------|-----|----------|
-| 2026-11-18 | 2026-Q4 | +13.0% | +5.6% | +4.8% | +5.6% |
 | 2026-11-19 | 2026-Q4 | +13.7% | +5.3% | +4.8% | +5.3% |
 | 2026-11-20 | 2026-Q4 | +13.6% | +5.3% | +4.8% | +5.3% |
 | 2026-11-21 | 2026-Q4 | +13.3% | +5.2% | +4.8% | +5.2% |
@@ -107,13 +106,14 @@
 | 2026-12-15 | 2026-Q4 | +8.0% | +5.2% | +4.9% | +5.2% |
 | 2026-12-16 | 2026-Q4 | +8.0% | +5.3% | +5.0% | +5.3% |
 | 2026-12-17 | 2026-Q4 | +6.5% | +5.2% | +4.9% | +5.2% |
+| 2026-12-18 | 2026-Q4 | +5.8% | +5.3% | +4.8% | +5.3% |
 
 ## Data Sources
 
 - **GDP:** DOSM `gdp_qtr_real` (YoY), `gdp_qtr_real_sa` (QoQ)
 - **Expenditure:** DOSM `gdp_qtr_real_demand`; **Sectors:** `gdp_qtr_real_supply`
 - **Vintages:** `docs/actuals_vintage.csv` (first-release frozen, revisions tracked)
-- **Last updated:** 2026-12-17
+- **Last updated:** 2026-12-18
 
 ---
 *Auto-generated daily via GitHub Actions. [Source](https://github.com/pengkodammaya/BM-ECB)*

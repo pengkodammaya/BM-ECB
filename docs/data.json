@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -7,10 +7,10 @@
   },
   "nowcast": {
     "quarter": "Q4 2026",
-    "dfm": 6.54,
-    "bvar": 5.21,
+    "dfm": 5.75,
+    "bvar": 5.28,
     "ar1": 5.5,
-    "ensemble": 5.21,
+    "ensemble": 5.28,
     "bvar_ci_10": null,
     "bvar_ci_90": null
   },
@@ -76,7 +76,7 @@
       "rmse": 2.589,
       "fda": 100.0,
       "n": 127,
-      "latest": 6.5
+      "latest": 5.8
     },
     {
       "model": "BVAR",
@@ -84,7 +84,7 @@
       "rmse": 1.103,
       "fda": 100.0,
       "n": 124,
-      "latest": 5.2
+      "latest": 5.3
     },
     {
       "model": "BEQ",
@@ -92,7 +92,7 @@
       "rmse": 1.574,
       "fda": 100.0,
       "n": 108,
-      "latest": 4.9
+      "latest": 4.8
     },
     {
       "model": "AR1",
@@ -116,7 +116,7 @@
       "rmse": 1.103,
       "fda": 100.0,
       "n": 126,
-      "latest": 5.2
+      "latest": 5.3
     }
   ],
   "byHorizon": [
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-18",
-      "target_quarter": "2026-Q4",
-      "dfm": 13.0,
-      "bvar": 5.6,
-      "beq": 4.8,
-      "ensemble": 5.6,
-      "actual": null
-    },
     {
       "date": "2026-11-19",
       "target_quarter": "2026-Q4",
@@ -499,6 +490,15 @@
       "beq": 4.9,
       "ensemble": 5.2,
       "actual": null
+    },
+    {
+      "date": "2026-12-18",
+      "target_quarter": "2026-Q4",
+      "dfm": 5.8,
+      "bvar": 5.3,
+      "beq": 4.8,
+      "ensemble": 5.3,
+      "actual": null
     }
   ],
   "arc_next": [
@@ -732,21 +732,21 @@
           "Q1 2027": 8.9
         }
       },
-      "imports": {
-        "levels": {
-          "Q2 2026": 151000.0,
-          "Q3 2026": 152000.0,
-          "Q4 2026": 178000.0,
-          "Q1 2027": 167000.0
-        },
-        "unit": "MYR Million"
-      },
       "exports": {
         "levels": {
           "Q2 2026": 179000.0,
           "Q3 2026": 180000.0,
           "Q4 2026": 210000.0,
           "Q1 2027": 184000.0
+        },
+        "unit": "MYR Million"
+      },
+      "imports": {
+        "levels": {
+          "Q2 2026": 151000.0,
+          "Q3 2026": 152000.0,
+          "Q4 2026": 178000.0,
+          "Q1 2027": 167000.0
         },
         "unit": "MYR Million"
       },
