@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "targetQuarter": "2026-Q4",
   "latestActual": {
     "quarter": "Q3 2026",
@@ -7,10 +7,10 @@
   },
   "nowcast": {
     "quarter": "Q4 2026",
-    "dfm": 8.76,
-    "bvar": 5.28,
+    "dfm": 9.13,
+    "bvar": 5.29,
     "ar1": 5.5,
-    "ensemble": 5.28,
+    "ensemble": 5.29,
     "bvar_ci_10": null,
     "bvar_ci_90": null
   },
@@ -76,7 +76,7 @@
       "rmse": 2.589,
       "fda": 100.0,
       "n": 127,
-      "latest": 8.8
+      "latest": 9.1
     },
     {
       "model": "BVAR",
@@ -92,7 +92,7 @@
       "rmse": 1.574,
       "fda": 100.0,
       "n": 108,
-      "latest": 4.8
+      "latest": 4.7
     },
     {
       "model": "AR1",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-11-24",
-      "target_quarter": "2026-Q4",
-      "dfm": 14.4,
-      "bvar": 5.3,
-      "beq": 4.8,
-      "ensemble": 5.3,
-      "actual": null
-    },
     {
       "date": "2026-11-25",
       "target_quarter": "2026-Q4",
@@ -499,6 +490,15 @@
       "beq": 4.8,
       "ensemble": 5.3,
       "actual": null
+    },
+    {
+      "date": "2026-12-24",
+      "target_quarter": "2026-Q4",
+      "dfm": 9.1,
+      "bvar": 5.3,
+      "beq": 4.7,
+      "ensemble": 5.3,
+      "actual": null
     }
   ],
   "arc_next": [
@@ -732,21 +732,21 @@
           "Q1 2027": 8.9
         }
       },
-      "exports": {
-        "levels": {
-          "Q2 2026": 179000.0,
-          "Q3 2026": 180000.0,
-          "Q4 2026": 210000.0,
-          "Q1 2027": 184000.0
-        },
-        "unit": "MYR Million"
-      },
       "imports": {
         "levels": {
           "Q2 2026": 151000.0,
           "Q3 2026": 152000.0,
           "Q4 2026": 178000.0,
           "Q1 2027": 167000.0
+        },
+        "unit": "MYR Million"
+      },
+      "exports": {
+        "levels": {
+          "Q2 2026": 179000.0,
+          "Q3 2026": 180000.0,
+          "Q4 2026": 210000.0,
+          "Q1 2027": 184000.0
         },
         "unit": "MYR Million"
       },
