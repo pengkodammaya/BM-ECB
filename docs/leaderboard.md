@@ -1,6 +1,6 @@
 # Malaysia GDP Nowcasting — Live Leaderboard
 
-**Updated:** 2026-12-26 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
+**Updated:** 2026-12-27 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
 
 ## GDP Nowcast (YoY %)
 
@@ -77,7 +77,6 @@
 
 | Date | Target Q | DFM | BVAR | BEQ | ENSEMBLE |
 |------|----------|-----|------|-----|----------|
-| 2026-11-27 | 2026-Q4 | +10.0% | +5.3% | +4.8% | +5.3% |
 | 2026-11-28 | 2026-Q4 | +9.6% | +5.3% | +4.8% | +5.3% |
 | 2026-11-29 | 2026-Q4 | +9.6% | +5.3% | +4.8% | +5.3% |
 | 2026-11-30 | 2026-Q4 | +10.1% | +5.3% | +4.8% | +5.3% |
@@ -107,13 +106,14 @@
 | 2026-12-24 | 2026-Q4 | +9.1% | +5.3% | +4.7% | +5.3% |
 | 2026-12-25 | 2026-Q4 | +9.1% | +5.3% | +4.7% | +5.3% |
 | 2026-12-26 | 2026-Q4 | +8.9% | +5.3% | +4.7% | +5.3% |
+| 2026-12-27 | 2026-Q4 | +8.9% | +5.3% | +4.7% | +5.3% |
 
 ## Data Sources
 
 - **GDP:** DOSM `gdp_qtr_real` (YoY), `gdp_qtr_real_sa` (QoQ)
 - **Expenditure:** DOSM `gdp_qtr_real_demand`; **Sectors:** `gdp_qtr_real_supply`
 - **Vintages:** `docs/actuals_vintage.csv` (first-release frozen, revisions tracked)
-- **Last updated:** 2026-12-26
+- **Last updated:** 2026-12-27
 
 ---
 *Auto-generated daily via GitHub Actions. [Source](https://github.com/pengkodammaya/BM-ECB)*
