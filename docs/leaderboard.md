@@ -1,6 +1,6 @@
 # Malaysia GDP Nowcasting — Live Leaderboard
 
-**Updated:** 2026-12-27 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
+**Updated:** 2026-12-28 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
 
 ## GDP Nowcast (YoY %)
 
@@ -8,7 +8,7 @@
 
 | Model | Nowcast |
 |-------|--------|
-| DFM | `+8.9%` |
+| DFM | `+9.2%` |
 | BVAR | `+5.3%` |
 | ENSEMBLE | `+5.3%` |
 
@@ -18,10 +18,10 @@
 
 | Component | BVAR | DFM | Actual (target Q) | Error |
 |-----------|------|-----|-------------------|-------|
-| **Private Consumption** (C) | +4.9% | +10.4% | pending | pending |
+| **Private Consumption** (C) | +4.9% | +10.5% | pending | pending |
 | **Gross Fixed Capital Formation** (I) | +5.0% | -1.9% | pending | pending |
 | **Government Consumption** (G) | +6.5% | +5.1% | pending | pending |
-| **Exports** (X) | +13.5% | +9.7% | pending | pending |
+| **Exports** (X) | +13.5% | +9.1% | pending | pending |
 | **Imports** (M) | +11.1% | +6.5% | pending | pending |
 
 ## GDP by Economic Sector (YoY %)
@@ -77,7 +77,6 @@
 
 | Date | Target Q | DFM | BVAR | BEQ | ENSEMBLE |
 |------|----------|-----|------|-----|----------|
-| 2026-11-28 | 2026-Q4 | +9.6% | +5.3% | +4.8% | +5.3% |
 | 2026-11-29 | 2026-Q4 | +9.6% | +5.3% | +4.8% | +5.3% |
 | 2026-11-30 | 2026-Q4 | +10.1% | +5.3% | +4.8% | +5.3% |
 | 2026-12-01 | 2026-Q4 | +7.9% | +5.3% | +4.9% | +5.3% |
@@ -107,13 +106,14 @@
 | 2026-12-25 | 2026-Q4 | +9.1% | +5.3% | +4.7% | +5.3% |
 | 2026-12-26 | 2026-Q4 | +8.9% | +5.3% | +4.7% | +5.3% |
 | 2026-12-27 | 2026-Q4 | +8.9% | +5.3% | +4.7% | +5.3% |
+| 2026-12-28 | 2026-Q4 | +9.2% | +5.3% | +4.7% | +5.3% |
 
 ## Data Sources
 
 - **GDP:** DOSM `gdp_qtr_real` (YoY), `gdp_qtr_real_sa` (QoQ)
 - **Expenditure:** DOSM `gdp_qtr_real_demand`; **Sectors:** `gdp_qtr_real_supply`
 - **Vintages:** `docs/actuals_vintage.csv` (first-release frozen, revisions tracked)
-- **Last updated:** 2026-12-27
+- **Last updated:** 2026-12-28
 
 ---
 *Auto-generated daily via GitHub Actions. [Source](https://github.com/pengkodammaya/BM-ECB)*
