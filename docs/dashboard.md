@@ -2,7 +2,7 @@
 
 > *Comparable to [OpenDOSM GDP Dashboard](https://open.dosm.gov.my/dashboard/gdp)*
 
-**Last updated:** 2026-12-31 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
+**Last updated:** 2027-01-01 | **Latest actual:** Q3 2026 | **Nowcasting:** Q1 2027
 
 ---
 
@@ -14,16 +14,16 @@
 |---|:---:|---|
 | **GDP Growth** | **`+5.5%`** | DOSM Official |
 
-### Q4 2026 Nowcast (YoY) — No ground truth yet
+### Q1 2027 Nowcast (YoY) — No ground truth yet
 
 | Model | Nowcast | vs AR(1) | Description |
 |-------|:-------:|:--------:|-------------|
-| **DFM** | `+7.4%` | 1.9pp | Dynamic Factor Model |
-| **BVAR** | `+5.3%` | -0.2pp | Bayesian VAR |
+| **DFM** | `+5.3%` | -0.2pp | Dynamic Factor Model |
+| **BVAR** | `+5.5%` | 0.0pp | Bayesian VAR |
 | **AR(1)** | `+5.5%` | — | Persistence (baseline) |
 | **Ensemble** | `+5.3%` | -0.2pp | Median of DFM + BVAR |
 
-> *Q4 2026 actuals expected via DOSM ARC*
+> *Q1 2027 actuals expected via DOSM ARC*
 
 ---
 
@@ -87,11 +87,11 @@
 
 | Date | Release |
 |------|---------|
-| 2026-01-16 | Advance Gross Domestic Product (GDP) Estimates Fourth Quarter 2025 |
-| 2026-01-23 | Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, November 2025 |
-| 2026-02-13 | Gross Domestic Product Fourth Quarter 2025 |
-| 2026-02-20 | Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, December 2025 |
-| 2026-03-19 | Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, January 2026 |
+| 2027-01-21 | Advance Gross Domestic Product (GDP) Estimates Fourth Quarter 2026 |
+| 2027-01-25 | Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, November 2026 |
+| 2027-02-12 | Gross Domestic Product Fourth Quarter 2026 |
+| 2027-02-23 | Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, December 2026 |
+| 2027-03-25 | Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, January 2027 |
 
 ---
 
@@ -99,7 +99,6 @@
 
 | Date | Target | DFM | BVAR | AR(1) | Ensemble | Actual |
 |------|:------:|:---:|:----:|:-----:|:--------:|:------:|
-| 2026-12-02 | 2026-Q4 | +8.3% | +5.3% | — | +5.3% | — |
 | 2026-12-03 | 2026-Q4 | +6.2% | +5.3% | — | +5.3% | — |
 | 2026-12-04 | 2026-Q4 | +6.9% | +5.3% | — | +5.3% | — |
 | 2026-12-05 | 2026-Q4 | +7.6% | +5.3% | — | +5.3% | — |
@@ -129,6 +128,7 @@
 | 2026-12-29 | 2026-Q4 | +9.5% | +5.3% | — | +5.3% | — |
 | 2026-12-30 | 2026-Q4 | +9.1% | +5.3% | — | +5.3% | — |
 | 2026-12-31 | 2026-Q4 | +7.4% | +5.3% | — | +5.3% | — |
+| 2027-01-01 | 2027-Q1 | +5.3% | +5.5% | — | +5.3% | — |
 
 ---
 

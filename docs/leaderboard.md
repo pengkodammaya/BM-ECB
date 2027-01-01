@@ -1,28 +1,28 @@
 # Malaysia GDP Nowcasting — Live Leaderboard
 
-**Updated:** 2026-12-31 | **Latest actual:** Q3 2026 | **Nowcasting:** Q4 2026
+**Updated:** 2027-01-01 | **Latest actual:** Q3 2026 | **Nowcasting:** Q1 2027
 
 ## GDP Nowcast (YoY %)
 
-*Nowcasting Q4 2026. Actual releases ~mid-2; scored once published.*
+*Nowcasting Q1 2027. Actual releases ~mid-5; scored once published.*
 
 | Model | Nowcast |
 |-------|--------|
-| DFM | `+7.4%` |
-| BVAR | `+5.3%` |
+| DFM | `+5.3%` |
+| BVAR | `+5.5%` |
 | ENSEMBLE | `+5.3%` |
 
 ## GDP by Expenditure Category (YoY %)
 
-*Nowcasts target Q4 2026. "Actual" is the FROZEN first-release value once Q4 2026 publishes; "pending" until then.*
+*Nowcasts target Q1 2027. "Actual" is the FROZEN first-release value once Q1 2027 publishes; "pending" until then.*
 
 | Component | BVAR | DFM | Actual (target Q) | Error |
 |-----------|------|-----|-------------------|-------|
-| **Private Consumption** (C) | +5.0% | +10.8% | pending | pending |
-| **Gross Fixed Capital Formation** (I) | +5.0% | -2.5% | pending | pending |
-| **Government Consumption** (G) | +6.5% | +5.1% | pending | pending |
-| **Exports** (X) | +13.2% | +8.3% | pending | pending |
-| **Imports** (M) | +11.2% | +6.4% | pending | pending |
+| **Private Consumption** (C) | +4.7% | +5.4% | pending | pending |
+| **Gross Fixed Capital Formation** (I) | +5.0% | +3.5% | pending | pending |
+| **Government Consumption** (G) | +7.4% | +5.0% | pending | pending |
+| **Exports** (X) | +16.2% | +4.5% | pending | pending |
+| **Imports** (M) | +13.5% | +4.9% | pending | pending |
 
 ## GDP by Economic Sector (YoY %)
 
@@ -77,7 +77,6 @@
 
 | Date | Target Q | DFM | BVAR | BEQ | ENSEMBLE |
 |------|----------|-----|------|-----|----------|
-| 2026-12-02 | 2026-Q4 | +8.3% | +5.3% | +4.8% | +5.3% |
 | 2026-12-03 | 2026-Q4 | +6.2% | +5.3% | +4.7% | +5.3% |
 | 2026-12-04 | 2026-Q4 | +6.9% | +5.3% | +4.8% | +5.3% |
 | 2026-12-05 | 2026-Q4 | +7.6% | +5.3% | +4.9% | +5.3% |
@@ -107,13 +106,14 @@
 | 2026-12-29 | 2026-Q4 | +9.5% | +5.3% | +4.7% | +5.3% |
 | 2026-12-30 | 2026-Q4 | +9.1% | +5.3% | +4.7% | +5.3% |
 | 2026-12-31 | 2026-Q4 | +7.4% | +5.3% | +4.7% | +5.3% |
+| 2027-01-01 | 2027-Q1 | +5.3% | +5.5% | +4.5% | +5.3% |
 
 ## Data Sources
 
 - **GDP:** DOSM `gdp_qtr_real` (YoY), `gdp_qtr_real_sa` (QoQ)
 - **Expenditure:** DOSM `gdp_qtr_real_demand`; **Sectors:** `gdp_qtr_real_supply`
 - **Vintages:** `docs/actuals_vintage.csv` (first-release frozen, revisions tracked)
-- **Last updated:** 2026-12-31
+- **Last updated:** 2027-01-01
 
 ---
 *Auto-generated daily via GitHub Actions. [Source](https://github.com/pengkodammaya/BM-ECB)*

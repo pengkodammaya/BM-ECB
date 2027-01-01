@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-31",
-  "targetQuarter": "2026-Q4",
+  "lastUpdated": "2027-01-01",
+  "targetQuarter": "2027-Q1",
   "latestActual": {
     "quarter": "Q3 2026",
     "yoy": 5.5
   },
   "nowcast": {
-    "quarter": "Q4 2026",
-    "dfm": 7.4,
-    "bvar": 5.3,
+    "quarter": "Q1 2027",
+    "dfm": 5.3,
+    "bvar": 5.53,
     "ar1": 5.5,
     "ensemble": 5.3,
     "bvar_ci_10": null,
@@ -76,7 +76,7 @@
       "rmse": 2.589,
       "fda": 100.0,
       "n": 127,
-      "latest": 7.4
+      "latest": 5.3
     },
     {
       "model": "BVAR",
@@ -84,7 +84,7 @@
       "rmse": 1.103,
       "fda": 100.0,
       "n": 124,
-      "latest": 5.3
+      "latest": 5.5
     },
     {
       "model": "BEQ",
@@ -92,7 +92,7 @@
       "rmse": 1.574,
       "fda": 100.0,
       "n": 108,
-      "latest": 4.7
+      "latest": 4.5
     },
     {
       "model": "AR1",
@@ -230,15 +230,6 @@
     }
   ],
   "recent": [
-    {
-      "date": "2026-12-02",
-      "target_quarter": "2026-Q4",
-      "dfm": 8.3,
-      "bvar": 5.3,
-      "beq": 4.8,
-      "ensemble": 5.3,
-      "actual": null
-    },
     {
       "date": "2026-12-03",
       "target_quarter": "2026-Q4",
@@ -499,109 +490,18 @@
       "beq": 4.7,
       "ensemble": 5.3,
       "actual": null
+    },
+    {
+      "date": "2027-01-01",
+      "target_quarter": "2027-Q1",
+      "dfm": 5.3,
+      "bvar": 5.5,
+      "beq": 4.5,
+      "ensemble": 5.3,
+      "actual": null
     }
   ],
   "arc_next": [
-    {
-      "date": "2026-01-16",
-      "release": "Advance Gross Domestic Product (GDP) Estimates Fourth Quarter 2025",
-      "ref": ""
-    },
-    {
-      "date": "2026-01-23",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, November 2025",
-      "ref": ""
-    },
-    {
-      "date": "2026-02-13",
-      "release": "Gross Domestic Product Fourth Quarter 2025",
-      "ref": ""
-    },
-    {
-      "date": "2026-02-20",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, December 2025",
-      "ref": ""
-    },
-    {
-      "date": "2026-03-19",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, January 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-04-17",
-      "release": "Advance Gross Domestic Product (GDP) Estimates First Quarter 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-04-24",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, February 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-05-15",
-      "release": "Gross Domestic Product First Quarter 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-05-25",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, March 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-06-25",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, April 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-07-17",
-      "release": "Advance Gross Domestic Product (GDP) Estimates Second Quarter 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-07-24",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, May 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-08-14",
-      "release": "Gross Domestic Product Second Quarter 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-08-24",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, June 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-09-25",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, July 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-10-16",
-      "release": "Advance Gross Domestic Product (GDP) Estimates Third Quarter 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-10-23",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, August 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-11-18",
-      "release": "Gross Domestic Product Third Quarter 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-11-25",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, September 2026",
-      "ref": ""
-    },
-    {
-      "date": "2026-12-24",
-      "release": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes, October 2026",
-      "ref": ""
-    },
     {
       "date": "2027-01-21",
       "release": "Advance Gross Domestic Product (GDP) Estimates Fourth Quarter 2026",
@@ -705,64 +605,64 @@
   ],
   "consensus": {
     "gdp_yoy": {
-      "Q2 2026": 4.7,
-      "Q3 2026": 5.1,
-      "Q4 2026": 5.0,
-      "Q1 2027": 4.8
+      "Q2 2026": 5.1,
+      "Q3 2026": 5.0,
+      "Q4 2026": 4.8,
+      "Q1 2027": 4.2
     },
     "gdp_qoq": {
-      "Q2 2026": -0.4,
-      "Q3 2026": 0.7,
-      "Q4 2026": 0.1,
-      "Q1 2027": 0.8
+      "Q2 2026": 0.7,
+      "Q3 2026": 0.1,
+      "Q4 2026": 0.8,
+      "Q1 2027": -0.2
     },
     "components": {
       "investment": {
         "levels": {
-          "Q2 2026": 101212.0,
-          "Q3 2026": 105497.0,
-          "Q4 2026": 109587.0,
-          "Q1 2027": 109272.0
+          "Q2 2026": 105497.0,
+          "Q3 2026": 109587.0,
+          "Q4 2026": 109272.0,
+          "Q1 2027": 108646.0
         },
         "unit": "MYR Million",
         "yoy": {
-          "Q2 2026": 1.5,
-          "Q3 2026": 9.4,
-          "Q4 2026": 13.4,
-          "Q1 2027": 8.9
+          "Q2 2026": 5.8,
+          "Q3 2026": 13.7,
+          "Q4 2026": 13.0,
+          "Q1 2027": 8.2
         }
-      },
-      "exports": {
-        "levels": {
-          "Q2 2026": 179000.0,
-          "Q3 2026": 180000.0,
-          "Q4 2026": 210000.0,
-          "Q1 2027": 184000.0
-        },
-        "unit": "MYR Million"
       },
       "imports": {
         "levels": {
-          "Q2 2026": 151000.0,
-          "Q3 2026": 152000.0,
-          "Q4 2026": 178000.0,
-          "Q1 2027": 167000.0
+          "Q2 2026": 152000.0,
+          "Q3 2026": 178000.0,
+          "Q4 2026": 167000.0,
+          "Q1 2027": 190000.0
+        },
+        "unit": "MYR Million"
+      },
+      "exports": {
+        "levels": {
+          "Q2 2026": 180000.0,
+          "Q3 2026": 210000.0,
+          "Q4 2026": 184000.0,
+          "Q1 2027": 230000.0
         },
         "unit": "MYR Million"
       },
       "consumption": {
         "levels": {
-          "Q2 2026": 277160.0,
-          "Q3 2026": 283231.0,
-          "Q4 2026": 282550.0,
-          "Q1 2027": 297047.0
+          "Q2 2026": 283231.0,
+          "Q3 2026": 282550.0,
+          "Q4 2026": 297047.0,
+          "Q1 2027": 295347.0
         },
         "unit": "MYR Million",
         "yoy": {
-          "Q2 2026": 7.9,
-          "Q3 2026": 4.2,
-          "Q4 2026": 6.7,
-          "Q1 2027": 10.2
+          "Q2 2026": 10.3,
+          "Q3 2026": 4.0,
+          "Q4 2026": 12.2,
+          "Q1 2027": 9.6
         }
       }
     },
